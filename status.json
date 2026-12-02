@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-12-02",
  "everyone": "running",
  "message": "This is a test.",
  "modules": {
@@ -8,5 +8,7 @@
  },
  "keys": {
   "330d67f70e52dc63770960bd807d3bb0d1917af9de0459c4705480c79aad7b12": "on"
- }
+ },
+ "latest": "0.2.13",
+ "download": "https://drive.google.com/drive/folders/1TaaqQpPdTGy9GedhRJ80L2Xn1oMVqfbh"
 }
