@@ -7,7 +7,8 @@
   "target-audience": "running"
  },
  "keys": {
-  "330d67f70e52dc63770960bd807d3bb0d1917af9de0459c4705480c79aad7b12": "on"
+  "330d67f70e52dc63770960bd807d3bb0d1917af9de0459c4705480c79aad7b12": "on",
+  "00e7a900155a09e2952df7d48158ed7f92ba3c849562f83734e302973fd3d4b2": "on"
  },
  "latest": "0.2.14",
  "download": "https://drive.google.com/drive/folders/1TaaqQpPdTGy9GedhRJ80L2Xn1oMVqfbh"
